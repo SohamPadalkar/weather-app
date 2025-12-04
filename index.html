@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" cont="width:device-width inital-scale=1">
+        <title>Clock-Weather App</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="app">
+            <header class="top-bar">
+                <input 
+                    type="text"
+                    id="city-input"
+                    placeholder="City Name ex. Mumbai"
+                />
+                <button id="search-btn">Search</button>
+            </header>
+            <main class="card">
+                <h1 id="city-name">City Name</h1>
+
+                <p id="date-text">Date will come here</p>
+                <p id="time-text">Time will come here</p>
+
+                <div class="weather-section">
+                    <p id="temperature-text">--°C</p>
+                    <p id="description-text">Weather Description</p>
+                </div>
+
+                <div class="city-image-wrapper">
+                    <img
+                        id="city-image"
+                        src="mumbai.jpeg"
+                        alt="City Illustration"
+                    />
+                </div>
+            </main>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
